@@ -1,1 +1,0 @@
-![Aura](https://github.com/FrankWhoee/Aura/blob/master/assets/aura.png)
