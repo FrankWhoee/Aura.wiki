@@ -4,9 +4,9 @@
 <a href="https://github.com/FrankWhoee/Aura/wiki/Question-and-Hypothesis">Question and Hypothesis</a><br>
 ### Background Research
 <a href="https://github.com/FrankWhoee/Aura/wiki/Background-Research---Part-I:-Glioblastoma-Multiforme">
-Background Research Part I: Glioblastoma Multiforme</a><br><br>
+Background Research Part I</a><br><br>
 <a href="https://github.com/FrankWhoee/Aura/wiki/Background-Research---Part-II:-Artificial-Intelligence-and-Neural-Networks">
-Background Research Part II: Artificial Intelligence and Neural Networks</a><br>
+Background Research Part II</a><br>
 
 ### What We've Discovered
 <a href="https://github.com/FrankWhoee/Aura/wiki/Procedure">Procedure</a><br>
