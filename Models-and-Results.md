@@ -9,7 +9,7 @@ Find here all the information about our models, their structures, performances a
 | Training  | 0.9706|0.0796	  | 265633  |
 | Testing  |0.9793| 	0.0710  | 31248 |
 
-<img src="https://raw.githubusercontent.com/FrankWhoee/Aura/master/assets/Figures/Model-11-results.png" alt="results-histogram">
+<img src="https://raw.githubusercontent.com/FrankWhoee/Aura/master/assets/Figures/Model-12-results.png" alt="results-histogram">
 
 ### Structure
 <img src="https://raw.githubusercontent.com/FrankWhoee/Aura/master/assets/Figures/convolutions.png" alt="convolutional">
