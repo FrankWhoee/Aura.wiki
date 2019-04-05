@@ -18,4 +18,4 @@ Figure 1
 Figure 2 <br>
 Note: Output layer of Figure 1 is the same as Figure 2.
 <br>
-<a href="https://codepen.io/FrankWhoee/pen/NoeXPy/">3D-Visualisation of Model-11</a>
+<a href="https://codepen.io/FrankWhoee/pen/NoeXPy/">3D-Visualisation of Model-12</a>
